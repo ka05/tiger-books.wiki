@@ -1,3 +1,1 @@
-
-
-
+This Application is designed to cater to the RIT students looking to buy or sell books
