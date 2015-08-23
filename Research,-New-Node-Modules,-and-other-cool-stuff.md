@@ -3,3 +3,16 @@ http://thejackalofjavascript.com/architecting-a-restful-node-js-app/
 
 
 http://stackoverflow.com/questions/15496915/how-to-implement-a-secure-rest-api-with-node-js
+
+
+# Account Systems
+## Role based access Control
+
+Role-based access control (RBAC) is a method of regulating access to computer or network resources based on the roles of individual users within an enterprise. In this context, access is the ability of an individual user to perform a specific task, such as view, create, or modify a file.
+
+Node.js module for RBAC
+Look at: https://www.npmjs.com/package/rbac2
+
+## Similar system for user accounting systems
+check the administration area about midway through the page
+http://jedireza.github.io/drywall/
