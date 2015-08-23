@@ -1,3 +1,10 @@
+# Format
+head tag(#) for the general problem
+head tag(##) for Solutions
+Paragraph for general explanations.
+head tag(###) for subsections in the description of the solution in relation to the problem
+
+# IDK so far 
 *** I will read format and add input after this because that is a lot of reading and big words.
 http://thejackalofjavascript.com/architecting-a-restful-node-js-app/
 
